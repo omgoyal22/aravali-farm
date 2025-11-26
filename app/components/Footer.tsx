@@ -9,28 +9,38 @@ const Footer = () => {
         @media (max-width: 768px) {
           .footer-grid {
             grid-template-columns: 1fr !important;
-            gap: 1rem !important;
+            gap: 0.8rem !important;
           }
           .footer-main {
             flex-direction: column !important;
+            min-height: 180px !important;
+            padding: 1.2rem !important;
+            gap: 1.5rem !important;
+            justify-content: center !important;
           }
           .footer-content {
-            padding: 1rem !important;
+            padding: 0.8rem !important;
+            align-items: center !important;
           }
         }
         @media (max-width: 480px) {
           .footer-section {
-            padding: 1rem !important;
+            padding: 0.8rem !important;
           }
           .footer-header {
-            font-size: 1.5rem !important;
+            font-size: 2rem !important;
+          }
+          .footer-main {
+            min-height: 160px !important;
+            padding: 1rem !important;
+            gap: 1.2rem !important;
           }
         }
       `}</style>
 
       <footer
         style={{
-          backgroundImage: 'url(/wowowow.jpeg)', // Background image
+          backgroundImage: 'url(/Born_Fire.png)', // Background image
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
@@ -58,14 +68,15 @@ const Footer = () => {
           className="footer-main"
           style={{
             display: 'flex',
-            minHeight: '250px',
+            minHeight: '200px',
             maxWidth: '1200px',
             margin: '0 auto',
-            padding: '2rem 2rem',
+            padding: '1.8rem 2rem',
             position: 'relative',
             zIndex: 1,
-            gap: '2rem',
+            gap: '3rem',
             alignItems: 'center',
+            justifyContent: 'space-between',
           }}
         >
           {/* Left Section - Arvali Farm */}
@@ -74,30 +85,31 @@ const Footer = () => {
   style={{
     flex: '1',
     color: '#ffffff',
-    padding: '1rem 1rem 1rem 1rem', // 🔹 Reduced left padding
+    padding: '1rem 1rem 1rem 0rem',
     display: 'flex',
     flexDirection: 'column',
     justifyContent: 'center',
     alignItems: 'flex-start',
+    maxWidth: '400px',
   }}
 >
-<h2
-  className="footer-header"
-  style={{
-    fontSize: '3.2rem',
-    fontWeight: '800',
-    fontFamily: "'Poppins', 'Inter', 'Helvetica Neue', sans-serif",
-    marginBottom: '1.2rem',
-    letterSpacing: '2.5px',
-    textTransform: 'uppercase',
-    paddingLeft: '0rem', // 🔹 Removed left padding
-    background: 'linear-gradient(90deg, #fff8e1, #ffd54f, #ffca28)', // 🔹 Warm gold gradient
-    WebkitBackgroundClip: 'text',
-    WebkitTextFillColor: 'transparent',
-    textShadow: '1px 1px 8px rgba(255, 215, 0, 0.25)', // 🔹 Subtle gold glow
-    transition: 'all 0.3s ease',
-  }}
->
+             <h2
+   className="footer-header"
+   style={{
+     fontSize: '3.2rem',
+     fontWeight: '700',
+     fontFamily: "'Poppins', 'Inter', 'Helvetica Neue', sans-serif",
+     marginBottom: '0.8rem',
+     letterSpacing: '1.5px',
+     textTransform: 'uppercase',
+     paddingLeft: '0rem', // 🔹 Removed left padding
+     background: 'linear-gradient(90deg, #fff8e1, #ffd54f, #ffca28)', // 🔹 Warm gold gradient
+     WebkitBackgroundClip: 'text',
+     WebkitTextFillColor: 'transparent',
+     textShadow: '1px 1px 8px rgba(255, 215, 0, 0.25)', // 🔹 Subtle gold glow
+     transition: 'all 0.3s ease',
+   }}
+ >
   Arvali Farm
 </h2>
 
@@ -106,19 +118,19 @@ const Footer = () => {
             {/* Decorative line */}
             <div
               style={{
-                width: '80px',
-                height: '3px',
+                width: '60px',
+                height: '2px',
                 background: 'linear-gradient(90deg, #4ade80, #22c55e)',
-                marginBottom: '1.5rem',
+                marginBottom: '1rem',
                 borderRadius: '2px',
               }}
             />
             
             <p
               style={{
-                fontSize: '1.1rem',
+                fontSize: '1rem',
                 color: 'rgba(255, 255, 255, 0.9)',
-                marginBottom: '1.5rem',
+                marginBottom: '1rem',
                 fontStyle: 'italic',
               }}
             >
@@ -128,8 +140,8 @@ const Footer = () => {
             {/* Location List */}
             <div
               style={{
-                fontSize: '1.3rem',
-                lineHeight: '2.2',
+                fontSize: '1.1rem',
+                lineHeight: '1.8',
                 color: '#ffffff',
                 display: 'flex',
                 flexWrap: 'wrap',
@@ -138,16 +150,16 @@ const Footer = () => {
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center' }}>
-                <span style={{ color: '#4ade80', marginRight: '0.5rem', fontSize: '1.5rem' }}>🌿</span>
+                <span style={{ color: '#ffffff', marginRight: '0.5rem', fontSize: '1.2rem' }}>🌿</span>
                 <span>Haldi</span>
               </div>
               <div style={{ display: 'flex', alignItems: 'center' }}>
-                <span style={{ color: '#4ade80', marginRight: '0.5rem', fontSize: '1.5rem' }}>🌿</span>
-                <span>Mehinfi</span>
+                <span style={{ color: '#ffffff', marginRight: '0.5rem', fontSize: '1.2rem' }}>🌿</span>
+                <span>Mehndi</span>
               </div>
               <div style={{ display: 'flex', alignItems: 'center' }}>
-                <span style={{ color: '#4ade80', marginRight: '0.5rem', fontSize: '1.5rem' }}>🌿</span>
-                <span>Bithtgdya</span>
+                <span style={{ color: '#ffffff', marginRight: '0.5rem', fontSize: '1.2rem' }}>🌿</span>
+                <span>Birthday</span>
               </div>
             </div>
           </div>
@@ -156,25 +168,27 @@ const Footer = () => {
           <div
             className="footer-content"
             style={{
-              flex: '1',
+              flex: '0.7',
               color: '#ffffff',
-              padding: '1rem',
+              padding: '0.8rem 0rem 0.8rem 0.8rem',
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
+              alignItems: 'flex-end',
             }}
           >
             {/* Contact Card */}
             <div
               style={{
                 backgroundColor: 'rgba(255, 255, 255, 0.12)',
-                borderRadius: '20px',
-                padding: '1.5rem',
+                borderRadius: '12px',
+                padding: '1rem',
                 backdropFilter: 'blur(15px)',
                 border: '1px solid rgba(255, 255, 255, 0.2)',
-                boxShadow: '0 8px 32px rgba(0, 0, 0, 0.3)',
+                boxShadow: '0 4px 16px rgba(0, 0, 0, 0.3)',
                 position: 'relative',
                 overflow: 'hidden',
+                maxWidth: '300px',
               }}
             >
               {/* Decorative background pattern */}
@@ -193,9 +207,9 @@ const Footer = () => {
               <div style={{ position: 'relative', zIndex: 1 }}>
                 <h3
                   style={{
-                    fontWeight: '700',
-                    fontSize: '1.8rem',
-                    marginBottom: '2rem',
+                    fontWeight: '600',
+                    fontSize: '1.1rem',
+                    marginBottom: '0.8rem',
                     textTransform: 'uppercase',
                     textAlign: 'center',
                     color: '#ffffff',
@@ -206,31 +220,31 @@ const Footer = () => {
                 </h3>
                 
                 {/* Phone Numbers */}
-                <div style={{ marginBottom: '1.5rem' }}>
+                <div style={{ marginBottom: '0.8rem' }}>
                   <h4 style={{ 
-                    fontWeight: '600', 
-                    fontSize: '1.1rem', 
-                    marginBottom: '0.8rem', 
+                    fontWeight: '500', 
+                    fontSize: '0.8rem', 
+                    marginBottom: '0.4rem', 
                     textTransform: 'uppercase',
-                    color: '#4ade80',
+                    color: '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
                   }}>
                     <span style={{ marginRight: '0.5rem' }}>📱</span>
                     Phone Numbers
                   </h4>
-                  <div style={{ paddingLeft: '1.5rem' }}>
-                    <p style={{ marginBottom: '0.5rem' }}>
+                  <div style={{ paddingLeft: '1rem' }}>
+                    <p style={{ marginBottom: '0.3rem' }}>
                       <a 
                         href="tel:+917903962473" 
                         style={{ 
                           color: '#fff', 
                           textDecoration: 'none',
-                          fontSize: '1.1rem',
+                          fontSize: '0.8rem',
                           fontWeight: '500',
                           transition: 'color 0.3s ease',
                         }}
-                        onMouseOver={(e) => e.currentTarget.style.color = '#4ade80'}
+                        onMouseOver={(e) => e.currentTarget.style.color = '#ffffff'}
                         onMouseOut={(e) => e.currentTarget.style.color = '#fff'}
                       >
                         +91 79039 62473
@@ -242,11 +256,11 @@ const Footer = () => {
                         style={{ 
                           color: '#fff', 
                           textDecoration: 'none',
-                          fontSize: '1.1rem',
+                          fontSize: '0.8rem',
                           fontWeight: '500',
                           transition: 'color 0.3s ease',
                         }}
-                        onMouseOver={(e) => e.currentTarget.style.color = '#4ade80'}
+                        onMouseOver={(e) => e.currentTarget.style.color = '#ffffff'}
                         onMouseOut={(e) => e.currentTarget.style.color = '#fff'}
                       >
                         +91 92112 55393
@@ -256,31 +270,31 @@ const Footer = () => {
                 </div>
 
                 {/* Email */}
-                <div style={{ marginBottom: '1.5rem' }}>
+                <div style={{ marginBottom: '0.8rem' }}>
                   <h4 style={{ 
-                    fontWeight: '600', 
-                    fontSize: '1.1rem', 
-                    marginBottom: '0.8rem', 
+                    fontWeight: '500', 
+                    fontSize: '0.8rem', 
+                    marginBottom: '0.4rem', 
                     textTransform: 'uppercase',
-                    color: '#4ade80',
+                    color: '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
                   }}>
                     <span style={{ marginRight: '0.5rem' }}>✉️</span>
                     Email
                   </h4>
-                  <div style={{ paddingLeft: '1.5rem' }}>
+                  <div style={{ paddingLeft: '1rem' }}>
                     <p>
                       <a 
                         href="mailto:rajsatyam200@gmail.com" 
                         style={{ 
                           color: '#fff', 
                           textDecoration: 'none',
-                          fontSize: '1.1rem',
+                          fontSize: '0.8rem',
                           fontWeight: '500',
                           transition: 'color 0.3s ease',
                         }}
-                        onMouseOver={(e) => e.currentTarget.style.color = '#4ade80'}
+                        onMouseOver={(e) => e.currentTarget.style.color = '#ffffff'}
                         onMouseOut={(e) => e.currentTarget.style.color = '#fff'}
                       >
                         rajsatyam200@gmail.com
@@ -290,25 +304,25 @@ const Footer = () => {
                 </div>
 
                 {/* Location */}
-                <div style={{ marginBottom: '2rem' }}>
+                <div style={{ marginBottom: '1rem' }}>
                   <h4 style={{ 
-                    fontWeight: '600', 
-                    fontSize: '1.1rem', 
-                    marginBottom: '0.8rem', 
+                    fontWeight: '500', 
+                    fontSize: '0.8rem', 
+                    marginBottom: '0.4rem', 
                     textTransform: 'uppercase',
-                    color: '#4ade80',
+                    color: '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
                   }}>
                     <span style={{ marginRight: '0.5rem' }}>📍</span>
                     Location
                   </h4>
-                  <div style={{ paddingLeft: '1.5rem' }}>
+                  <div style={{ paddingLeft: '1rem' }}>
                     <p style={{ 
                       color: '#fff', 
-                      fontSize: '1.1rem',
+                      fontSize: '0.8rem',
                       fontWeight: '500',
-                      lineHeight: '1.4',
+                      lineHeight: '1.3',
                     }}>
                       Plot No - 7A, Para, Pachgaon,<br />
                       Gurugram, Haryana 122105
@@ -319,7 +333,7 @@ const Footer = () => {
                 {/* Action Buttons */}
                 <div style={{ 
                   display: 'flex', 
-                  gap: '1rem', 
+                  gap: '0.8rem', 
                   justifyContent: 'center',
                   flexWrap: 'wrap',
                 }}>
@@ -328,15 +342,16 @@ const Footer = () => {
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
-                      padding: '14px 28px',
-                      borderRadius: '30px',
-                      background: 'linear-gradient(135deg, #25D366 0%, #128C7E 100%)',
+                      padding: '8px 16px',
+                      borderRadius: '20px',
+                      background: 'rgba(255, 255, 255, 0.2)',
                       color: '#ffffff',
                       textDecoration: 'none',
-                      fontWeight: '600',
-                      fontSize: '1rem',
+                      fontWeight: '500',
+                      fontSize: '0.8rem',
                       transition: 'all 0.3s ease',
-                      boxShadow: '0 4px 15px rgba(37, 211, 102, 0.3)',
+                      boxShadow: '0 3px 8px rgba(0, 0, 0, 0.2)',
+                      border: '1px solid rgba(255, 255, 255, 0.3)',
                     }}
                     onMouseOver={(e) => {
                       e.currentTarget.style.transform = 'translateY(-2px)';
@@ -355,15 +370,16 @@ const Footer = () => {
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
-                      padding: '14px 28px',
-                      borderRadius: '30px',
-                      background: 'linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)',
+                      padding: '8px 16px',
+                      borderRadius: '20px',
+                      background: 'rgba(255, 255, 255, 0.2)',
                       color: '#ffffff',
                       textDecoration: 'none',
-                      fontWeight: '600',
-                      fontSize: '1rem',
+                      fontWeight: '500',
+                      fontSize: '0.8rem',
                       transition: 'all 0.3s ease',
-                      boxShadow: '0 4px 15px rgba(59, 130, 246, 0.3)',
+                      boxShadow: '0 3px 8px rgba(0, 0, 0, 0.2)',
+                      border: '1px solid rgba(255, 255, 255, 0.3)',
                     }}
                     onMouseOver={(e) => {
                       e.currentTarget.style.transform = 'translateY(-2px)';
@@ -388,8 +404,8 @@ const Footer = () => {
             backgroundColor: 'rgba(26, 25, 25, 0.4)',
             color: '#a19d9dff',
             textAlign: 'center',
-            padding: '1rem',
-            fontSize: '0.9rem',
+            padding: '0.8rem',
+            fontSize: '0.8rem',
             position: 'relative',
             zIndex: 1,
           }}

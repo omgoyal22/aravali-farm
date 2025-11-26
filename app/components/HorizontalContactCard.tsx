@@ -48,7 +48,8 @@ const HorizontalContactCard = () => {
       flexDirection: 'column',
       gap: '1.5rem',
       padding: '1rem 0',
-      alignItems: 'center'
+      alignItems: 'center',
+      fontFamily: "'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
     }}>
 
 
@@ -73,48 +74,52 @@ const HorizontalContactCard = () => {
               transition: 'all 0.2s ease',
               backgroundColor: 'transparent'
             }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = '#f8f9fa'
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = 'transparent'
-            }}
             onClick={() => handleItemClick(item)}
           >
-            {/* Icon */}
-            <div style={{
-              width: '40px',
-              height: '40px',
-              background: '#667eea',
-              borderRadius: '50%',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              fontSize: '1.2rem',
-              flexShrink: 0
-            }}>
-              {item.icon}
-            </div>
+             {/* Icon */}
+             <div style={{
+               width: '40px',
+               height: '40px',
+               background: 'rgba(255, 255, 255, 0.2)',
+               borderRadius: '50%',
+               display: 'flex',
+               alignItems: 'center',
+               justifyContent: 'center',
+               fontSize: '1.2rem',
+               flexShrink: 0,
+               border: '1px solid rgba(255, 255, 255, 0.3)',
+               backdropFilter: 'blur(10px)'
+             }}>
+               {item.icon}
+             </div>
 
-            {/* Text Content */}
-            <div style={{ flex: 1 }}>
-              <h3 style={{
-                fontSize: '1rem',
-                color: '#2d3748',
-                margin: '0 0 0.25rem 0',
-                fontWeight: '600'
-              }}>
-                {item.title}
-              </h3>
-              <p style={{
-                margin: 0,
-                color: '#4a5568',
-                fontSize: '0.9rem',
-                fontWeight: '500'
-              }}>
-                {item.value}
-              </p>
-            </div>
+             {/* Text Content */}
+             <div style={{ flex: 1 }}>
+               <h3 style={{
+                 fontSize: '1.1rem',
+                 color: '#ffffff',
+                 margin: '0 0 0.25rem 0',
+                 fontWeight: '700',
+                 textShadow: '0 2px 4px rgba(0, 0, 0, 0.6)',
+                 letterSpacing: '0.5px',
+                 textTransform: 'uppercase',
+                 fontFamily: "'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+               }}>
+                 {item.title}
+               </h3>
+               <p style={{
+                 margin: 0,
+                 color: '#ffffff',
+                 fontSize: '1rem',
+                 fontWeight: '600',
+                 textShadow: '0 2px 4px rgba(0, 0, 0, 0.6)',
+                 letterSpacing: '0.3px',
+                 lineHeight: '1.4',
+                 fontFamily: "'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+               }}>
+                 {item.value}
+               </p>
+             </div>
           </div>
         ))}
       </div>
@@ -138,7 +143,9 @@ const HorizontalContactCard = () => {
             borderRadius: '25px',
             textDecoration: 'none',
             fontSize: '1.1rem',
-            fontWeight: '600',
+            fontWeight: '700',
+            fontFamily: "'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+            letterSpacing: '0.5px',
             transition: 'all 0.3s ease',
             boxShadow: '0 4px 15px rgba(37, 211, 102, 0.3)',
             minWidth: '200px'

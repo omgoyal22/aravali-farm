@@ -114,12 +114,40 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section style={{
         padding: '2rem 0',
-        background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
         position: 'relative',
         overflow: 'hidden',
         height: '60vh',
         minHeight: '500px'
       }}>
+        {/* Video Background */}
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          style={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            zIndex: 0
+          }}
+        >
+          <source src="/LivingRoom5 (online-video-cutter.com) (1).mp4" type="video/mp4" />
+        </video>
+        
+        {/* Dark overlay for better text visibility */}
+        <div style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          width: '100%',
+          height: '100%',
+          backgroundColor: 'rgba(0, 0, 0, 0.4)',
+          zIndex: 1
+        }}></div>
         {/* Decorative Background Elements */}
         <div style={{
           position: 'absolute',
@@ -129,7 +157,7 @@ export default function ContactPage() {
           height: '200px',
           background: 'radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%)',
           borderRadius: '50%',
-          zIndex: 1
+          zIndex: 2
         }}></div>
         <div style={{
           position: 'absolute',
@@ -139,7 +167,7 @@ export default function ContactPage() {
           height: '300px',
           background: 'radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%)',
           borderRadius: '50%',
-          zIndex: 1
+          zIndex: 2
         }}></div>
         
         <div style={{
@@ -167,7 +195,7 @@ export default function ContactPage() {
               display: 'flex',
               height: '100%'
             }}>
-              <div style={{
+              {/* <div style={{
                 position: 'relative',
                 marginLeft:'5px',
                 marginTop:'120px',
@@ -191,96 +219,8 @@ export default function ContactPage() {
                 e.currentTarget.style.transform = 'rotate(-2deg) scale(1)';
                 e.currentTarget.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.3)';
               }}>
-                <img 
-                  src="/images/Property.png" 
-                  alt="Aravali Farm Property"
-                  style={{
-                    width: '100%',
-                    height: '100%',
-                    objectFit: 'cover',
-                    borderRadius: '15px 40px 15px 40px',
-                    display: 'block',
-                    filter: 'brightness(1.05) contrast(1.1)'
-                  }}
-                />
-                {/* Decorative overlay */}
-                <div style={{
-                  position: 'absolute',
-                  top: '15px',
-                  right: '15px',
-                  background: 'rgba(255, 255, 255, 0.9)',
-                  backdropFilter: 'blur(10px)',
-                  padding: '0.75rem 1rem',
-                  borderRadius: '20px',
-                  boxShadow: '0 8px 20px rgba(0, 0, 0, 0.15)',
-                  border: '1px solid rgba(255, 255, 255, 0.3)'
-                }}>
-                  <div style={{
-                    fontSize: '0.8rem',
-                    color: '#667eea',
-                    fontWeight: '600',
-                    textTransform: 'uppercase',
-                    letterSpacing: '0.05em'
-                  }}>Aravali Farm</div>
-                </div>
-                {/* Floating elements */}
-                <div style={{
-                  position: 'absolute',
-                  bottom: '20px',
-                  left: '20px',
-                  display: 'flex',
-                  gap: '0.75rem'
-                }}>
-                  <div style={{
-                    width: '40px',
-                    height: '40px',
-                    background: 'rgba(255, 255, 255, 0.9)',
-                    borderRadius: '50%',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    fontSize: '1.2rem',
-                    boxShadow: '0 4px 15px rgba(0, 0, 0, 0.15)',
-                    backdropFilter: 'blur(10px)',
-                    cursor: 'pointer',
-                    transition: 'all 0.3s ease'
-                  }}
-                  onMouseOver={(e) => {
-                    e.currentTarget.style.transform = 'scale(1.1)';
-                    e.currentTarget.style.background = 'rgba(255, 255, 255, 1)';
-                  }}
-                  onMouseOut={(e) => {
-                    e.currentTarget.style.transform = 'scale(1)';
-                    e.currentTarget.style.background = 'rgba(255, 255, 255, 0.9)';
-                  }}>
-                    📍
-                  </div>
-                  <div style={{
-                    width: '40px',
-                    height: '40px',
-                    background: 'rgba(255, 255, 255, 0.9)',
-                    borderRadius: '50%',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    fontSize: '1.2rem',
-                    boxShadow: '0 4px 15px rgba(0, 0, 0, 0.15)',
-                    backdropFilter: 'blur(10px)',
-                    cursor: 'pointer',
-                    transition: 'all 0.3s ease'
-                  }}
-                  onMouseOver={(e) => {
-                    e.currentTarget.style.transform = 'scale(1.1)';
-                    e.currentTarget.style.background = 'rgba(255, 255, 255, 1)';
-                  }}
-                  onMouseOut={(e) => {
-                    e.currentTarget.style.transform = 'scale(1)';
-                    e.currentTarget.style.background = 'rgba(255, 255, 255, 0.9)';
-                  }}>
-                    🏡
-                  </div>
-                </div>
-              </div>
+                
+              </div> */}
             </div>
 
             {/* Right Side - Contact Details */}
